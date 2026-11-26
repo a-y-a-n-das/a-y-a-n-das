@@ -98,8 +98,8 @@
 # :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#4](https://github.com/ahaan-shah/opentern/pull/4) in [ahaan-shah/opentern](https://github.com/ahaan-shah/opentern)
-2. 🔒 Closed issue [#1371](https://github.com/amir1376/ab-download-manager/issues/1371) in [amir1376/ab-download-manager](https://github.com/amir1376/ab-download-manager)
+1. 🗣 Commented on [#4](https://github.com/ahaan-shah/opentern/pull/4#issuecomment-7195078454) in [ahaan-shah/opentern](https://github.com/ahaan-shah/opentern)
+2. 💪 Opened PR [#4](https://github.com/ahaan-shah/opentern/pull/4) in [ahaan-shah/opentern](https://github.com/ahaan-shah/opentern)
 3. ❗ Opened issue [#1371](https://github.com/amir1376/ab-download-manager/issues/1371) in [amir1376/ab-download-manager](https://github.com/amir1376/ab-download-manager)
 4. 🗣 Commented on [#405](https://github.com/valhalla/web-app/pull/405#issuecomment-4149963533) in [valhalla/web-app](https://github.com/valhalla/web-app)
 5. 💪 Opened PR [#408](https://github.com/valhalla/web-app/pull/408) in [valhalla/web-app](https://github.com/valhalla/web-app)
