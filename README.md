@@ -98,11 +98,11 @@
 # :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#11](https://github.com/ahaan-shah/opentern/pull/11#issuecomment-7237333082) in [ahaan-shah/opentern](https://github.com/ahaan-shah/opentern)
-2. 💪 Opened PR [#11](https://github.com/ahaan-shah/opentern/pull/11) in [ahaan-shah/opentern](https://github.com/ahaan-shah/opentern)
-3. 🗣 Commented on [#4](https://github.com/ahaan-shah/opentern/pull/4#issuecomment-7195078454) in [ahaan-shah/opentern](https://github.com/ahaan-shah/opentern)
-4. 💪 Opened PR [#4](https://github.com/ahaan-shah/opentern/pull/4) in [ahaan-shah/opentern](https://github.com/ahaan-shah/opentern)
-5. 💪 Opened PR [#408](https://github.com/valhalla/web-app/pull/408) in [valhalla/web-app](https://github.com/valhalla/web-app)
+1. 🎉 Merged PR [#1](https://github.com/a-y-a-n-das/opentern/pull/1) in [a-y-a-n-das/opentern](https://github.com/a-y-a-n-das/opentern)
+2. 💪 Opened PR [#1](https://github.com/a-y-a-n-das/opentern/pull/1) in [a-y-a-n-das/opentern](https://github.com/a-y-a-n-das/opentern)
+3. 🗣 Commented on [#11](https://github.com/ahaan-shah/opentern/pull/11#issuecomment-7237333082) in [ahaan-shah/opentern](https://github.com/ahaan-shah/opentern)
+4. 💪 Opened PR [#11](https://github.com/ahaan-shah/opentern/pull/11) in [ahaan-shah/opentern](https://github.com/ahaan-shah/opentern)
+5. 🗣 Commented on [#4](https://github.com/ahaan-shah/opentern/pull/4#issuecomment-7195078454) in [ahaan-shah/opentern](https://github.com/ahaan-shah/opentern)
 <!--END_SECTION:activity-->
 
 ## 🏆 Trophies
